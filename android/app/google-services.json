@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1073816231237",
+    "project_id": "lostfound-8c16a",
+    "storage_bucket": "lostfound-8c16a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1073816231237:android:9b51db5e7cf6501306322c",
+        "android_client_info": {
+          "package_name": "com.devspace.lost_found_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZyHz2A0bv5T-fc4IUf2_Yis-ylRCA7zA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
